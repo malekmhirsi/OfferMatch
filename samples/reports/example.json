@@ -1,0 +1,22 @@
+{
+  "score": 76.4,
+  "coverage": 0.8,
+  "text_similarity": 0.68,
+  "present": ["CSS", "Git", "HTML", "JavaScript"],
+  "missing": ["React"],
+  "weights": {"CSS": 1, "Git": 1, "HTML": 1, "JavaScript": 2, "React": 2},
+  "weight_reasons": {
+    "CSS": "Mentionnée sans marqueur de priorité détecté.",
+    "Git": "Mentionnée sans marqueur de priorité détecté.",
+    "HTML": "Mentionnée sans marqueur de priorité détecté.",
+    "JavaScript": "Mentionnée près d'une rubrique de compétences requises.",
+    "React": "Mentionnée près d'une rubrique de compétences requises."
+  },
+  "coverage_weight": 0.7,
+  "text_weight": 0.3,
+  "warning": null,
+  "locations": {"JavaScript": ["Compétences"], "HTML": ["Projets"]},
+  "offer": "Offre fictive frontend",
+  "candidate_name": "Alex Martin",
+  "interpretation": "Bonne correspondance"
+}

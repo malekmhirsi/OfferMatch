@@ -1,0 +1,5 @@
+Fichier de démonstration de CV fictif.
+
+Pour utiliser OfferMatch, remplacez ce fichier par votre CV PDF local. Aucun CV personnel
+n'est inclus dans le dépôt. Exemple de profil fictif : étudiant en informatique, projets Python,
+React, JavaScript, HTML, CSS, Git et Docker. Formation en développement logiciel.

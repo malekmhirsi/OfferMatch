@@ -1,0 +1,32 @@
+Offre de stage — Développeur·euse Full Stack
+Entreprise : Atelier Numérique (entreprise fictive)
+Lieu : Lyon, France
+Durée : 6 mois
+
+À propos du stage
+
+Atelier Numérique cherche un ou une stagiaire pour contribuer à une application web
+destinée à simplifier la gestion de projets pour de petites équipes. Vous travaillerez
+avec les développeurs et la responsable produit, avec un accompagnement régulier.
+
+Missions
+
+- Développer et améliorer des fonctionnalités pour l'application web.
+- Participer à la création d'interfaces accessibles et adaptatives.
+- Connecter l'interface aux API et contribuer à leur évolution.
+- Écrire des tests, corriger des anomalies et participer aux revues de code.
+- Documenter les changements et échanger avec l'équipe produit.
+
+Compétences requises
+
+- Connaissances en JavaScript et React.
+- Bases en HTML et CSS.
+
+- Connaissance de Git et du travail avec un système de gestion de versions.
+- Notions de SQL et de bases de données relationnelles.
+- Capacité à communiquer et à travailler en équipe.
+
+Candidature
+
+Merci de transmettre un CV et quelques lignes sur un projet informatique qui vous a
+intéressé. Cette offre est fictive et créée uniquement pour tester OfferMatch.

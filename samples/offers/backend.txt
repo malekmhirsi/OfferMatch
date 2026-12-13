@@ -1,0 +1,4 @@
+Stage développement backend — Toulouse
+
+Technologies requises : Python, SQL, Docker, Git et Linux.
+Missions : concevoir des API, écrire des tests et participer aux revues de code.

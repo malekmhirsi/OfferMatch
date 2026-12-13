@@ -1,0 +1,5 @@
+Stage développeur frontend — Paris
+
+Missions : participer au développement d'une application web et collaborer avec l'équipe produit.
+Compétences requises : JavaScript, React, HTML, CSS et Git.
+Une expérience avec Docker est appréciée. La connaissance de SQL est un plus.

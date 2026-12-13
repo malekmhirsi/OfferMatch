@@ -1,0 +1,4 @@
+Stage développement mobile — Nantes
+
+Compétences requises : Java, Kotlin, Git et Android.
+Une connaissance de SQL est appréciée. Le stage inclut la création et les tests d'applications.

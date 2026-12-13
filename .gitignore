@@ -1,0 +1,26 @@
+# Environnements et fichiers générés par Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Documents locaux potentiellement personnels
+*.pdf
+!samples/cv_fictif.pdf
+*.docx
+*.doc
+*.env
+.env
+
+# Rapports générés à la racine (ils peuvent contenir des données de CV)
+/rapport*
+/rank.*
+
+# Fichiers propres au système
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+Stage data analyst — Lyon
+
+Missions : analyser des jeux de données et présenter des résultats à l'équipe.
+Compétences requises : Python, SQL, Excel et Power BI.
+La connaissance de Tableau et de statistiques est appréciée.
