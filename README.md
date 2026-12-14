@@ -77,3 +77,8 @@ Le mode normal fonctionne hors ligne : aucun CV ni texte d'offre n'est envoyé �
 ## Licence
 
 MIT. Voir [LICENSE](LICENSE).
+
+## Auteurs
+
+- Mohamed Malek Mhirsi – [@malekmhirsi](https://github.com/malekmhirsi)
+- Abdelmoemen Tiliouine – [@moemen37](https://github.com/moemen37)
