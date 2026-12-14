@@ -54,6 +54,12 @@ Les compétences et leurs synonymes sont maintenus dans [`data/skills.yaml`](dat
 
 Des exemples synthétiques sont disponibles dans [`samples/reports/`](samples/reports/). Ils ne contiennent aucune donnée réelle.
 
+### Aperçu du rapport HTML
+
+Le rapport présente le score, les compétences reconnues et celles à apprendre :
+
+![Exemple de rapport HTML OfferMatch](docs/images/rapport-exemple.png)
+
 ## Développement
 
 ```bash

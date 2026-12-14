@@ -8,6 +8,8 @@ build/
 dist/
 .pytest_cache/
 .ruff_cache/
+.coverage
+/.vscode/settings.json
 
 # Documents locaux potentiellement personnels
 *.pdf
