@@ -1,11 +1,12 @@
 """Explainable skill coverage and TF-IDF similarity scoring."""
 
+import re
 from dataclasses import dataclass
 
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
-from offermatch.skills import extract_skills
+from offermatch.skills import extract_skills, normalize
 
 
 @dataclass
@@ -29,11 +30,24 @@ def _weight_for(skill: str, offer: str, skills: dict[str, list[str]]) -> tuple[i
     aliases = skills[skill]
     offer_lines = offer.splitlines()
     for index, line in enumerate(offer_lines):
-        line_lower = line.casefold()
-        if any(alias.casefold() in line_lower for alias in aliases):
-            context = " ".join(offer_lines[max(0, index - 1): index + 2]).casefold()
-            if any(word in context for word in ("requis", "compétences", "competences", "technologies", "required", "skills")):
-                return 2, "Mentionnée près d'une rubrique de compétences requises."
+        normalized_line = normalize(line)
+        for alias in aliases:
+            candidate = normalize(alias)
+            match = (
+                re.search(
+                    rf"(?<![a-z0-9+#]){re.escape(candidate)}(?![a-z0-9+#])",
+                    normalized_line,
+                )
+                if candidate
+                else None
+            )
+            if match:
+                prefix = normalized_line[:match.start()]
+                context = re.split(r"[.!?;]", prefix)[-1]
+                if index and not context.strip():
+                    context = normalize(offer_lines[index - 1])
+                if any(word in context for word in ("requis", "competences", "technologies", "required", "skills")):
+                    return 2, "Mentionnée près d'une rubrique de compétences requises."
     return 1, "Mentionnée dans l'offre sans marqueur de priorité détecté."
 
 

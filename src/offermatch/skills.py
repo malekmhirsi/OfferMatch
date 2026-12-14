@@ -43,7 +43,9 @@ def extract_skills(text: str, skills: dict[str, list[str]]) -> set[str]:
     for canonical, aliases in skills.items():
         for alias in aliases:
             candidate = normalize(alias)
-            if candidate and f" {candidate} " in normalized:
+            if candidate and re.search(
+                rf"(?<![a-z0-9+#]){re.escape(candidate)}(?![a-z0-9+#])", normalized
+            ):
                 found.add(canonical)
                 break
     return found
