@@ -4,7 +4,6 @@ import re
 
 from offermatch.skills import normalize
 
-
 _NON_NAME_HEADINGS = {
     "cv", "curriculum vitae", "resume", "resumé", "profil", "profile",
     "competences", "skills", "experience", "formation", "education", "projets", "projects",

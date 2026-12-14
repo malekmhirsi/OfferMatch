@@ -1,6 +1,5 @@
 from offermatch.scoring import analyze
 
-
 SKILLS = {"Python": ["Python"], "SQL": ["SQL"], "Docker": ["Docker"]}
 
 

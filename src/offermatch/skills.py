@@ -6,7 +6,6 @@ from pathlib import Path
 
 import yaml
 
-
 DEFAULT_SKILLS = Path(__file__).resolve().parent / "skills.yaml"
 if not DEFAULT_SKILLS.is_file():
     DEFAULT_SKILLS = Path(__file__).resolve().parents[2] / "data" / "skills.yaml"
@@ -26,13 +25,13 @@ def load_skills(path: str | Path | None = None) -> dict[str, list[str]]:
         raise FileNotFoundError(f"Dictionnaire de compétences introuvable : {source}")
     data = yaml.safe_load(source.read_text(encoding="utf-8")) or {}
     if not isinstance(data, dict):
-        raise ValueError("Le dictionnaire YAML doit être un objet de compétences.")
+        raise TypeError("Le dictionnaire YAML doit être un objet de compétences.")
     result: dict[str, list[str]] = {}
     for name, aliases in data.items():
         if isinstance(aliases, str):
             aliases = [aliases]
         if not isinstance(aliases, list):
-            raise ValueError(f"Les synonymes de {name} doivent former une liste.")
+            raise TypeError(f"Les synonymes de {name} doivent former une liste.")
         result[str(name)] = [str(name), *(str(alias) for alias in aliases)]
     return result
 
